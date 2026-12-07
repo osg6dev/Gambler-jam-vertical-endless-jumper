@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://bdm83yw3qjse8"]
+
+[ext_resource type="Script" uid="uid://bw5nfqsmy1egj" path="res://scenes/main_character.gd" id="1_ig48j"]
+[ext_resource type="Texture2D" uid="uid://bp3iowkfvs4f1" path="res://icon.svg" id="1_nrcqd"]
+[ext_resource type="Texture2D" uid="uid://doaccmm171k5v" path="res://6d88875a-9acd-4700-9a83-ddec80d3b0b1.png" id="2_ig48j"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_nrcqd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_nrcqd")
+}],
+"loop": 1,
+"name": &"crouching",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ig48j")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ig48j")
+}],
+"loop": 1,
+"name": &"jumping",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ig48j")
+}],
+"loop": 1,
+"name": &"running",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0y7vt"]
+size = Vector2(48.5, 44)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ig48j"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=448719249]
+script = ExtResource("1_ig48j")
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=2051349011]
+texture_filter = 1
+position = Vector2(-0.007577896, 0)
+scale = Vector2(0.0468898, 0.028645843)
+sprite_frames = SubResource("SpriteFrames_nrcqd")
+animation = &"crouching"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=231420205]
+shape = SubResource("RectangleShape2D_0y7vt")
+
+[node name="CeilingCheck" type="ShapeCast2D" parent="." unique_id=1358707616]
+shape = SubResource("RectangleShape2D_ig48j")
