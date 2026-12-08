@@ -1,16 +1,17 @@
 [gd_scene format=3 uid="uid://bccmhrs5y4m2"]
 
-[ext_resource type="Texture2D" uid="uid://61t2fih1fiwl" path="res://textures/map-textures/dev-test-textures(to delete later)/CaveBush.png" id="1_efxa6"]
+[ext_resource type="Texture2D" uid="uid://61t2fih1fiwl" path="res://textures/map-textures/dev-test/CaveBush.png" id="1_efxa6"]
 [ext_resource type="PackedScene" uid="uid://bdm83yw3qjse8" path="res://scenes/main_character.tscn" id="1_ig7tw"]
-[ext_resource type="Texture2D" uid="uid://ndwgx23tkid" path="res://textures/map-textures/dev-test-textures(to delete later)/CaveCracks.png" id="2_dg77c"]
-[ext_resource type="Texture2D" uid="uid://ch8q8hj56dap3" path="res://textures/map-textures/dev-test-textures(to delete later)/CaveCrystals.png" id="3_ycdy4"]
-[ext_resource type="Texture2D" uid="uid://bwhftd63755e3" path="res://textures/map-textures/dev-test-textures(to delete later)/CaveGoldenStones.png" id="4_w48qg"]
-[ext_resource type="Texture2D" uid="uid://bgsihd1hm1a3x" path="res://textures/map-textures/dev-test-textures(to delete later)/CaveLavaRocks.png" id="5_vivmo"]
-[ext_resource type="Texture2D" uid="uid://drkwhu4bp65ba" path="res://textures/map-textures/dev-test-textures(to delete later)/CaveMagma.png" id="6_2cqfq"]
-[ext_resource type="Texture2D" uid="uid://012vntr6lhq6" path="res://textures/map-textures/dev-test-textures(to delete later)/CaveMagmaRocks.png" id="7_yaehf"]
-[ext_resource type="Texture2D" uid="uid://cyo820rl0xobi" path="res://textures/map-textures/dev-test-textures(to delete later)/CaveMagmaSoil.png" id="8_074og"]
-[ext_resource type="Texture2D" uid="uid://cmk4bwooinfv5" path="res://textures/map-textures/dev-test-textures(to delete later)/CaveToxicSpores.png" id="9_cegan"]
-[ext_resource type="Texture2D" uid="uid://bqsi8g61u7cal" path="res://textures/map-textures/dev-test-textures(to delete later)/CaveToxicSubstance.png" id="10_82xsv"]
+[ext_resource type="Texture2D" uid="uid://ndwgx23tkid" path="res://textures/map-textures/dev-test/CaveCracks.png" id="2_dg77c"]
+[ext_resource type="Texture2D" uid="uid://ch8q8hj56dap3" path="res://textures/map-textures/dev-test/CaveCrystals.png" id="3_ycdy4"]
+[ext_resource type="Texture2D" uid="uid://bwhftd63755e3" path="res://textures/map-textures/dev-test/CaveGoldenStones.png" id="4_w48qg"]
+[ext_resource type="Texture2D" uid="uid://bgsihd1hm1a3x" path="res://textures/map-textures/dev-test/CaveLavaRocks.png" id="5_vivmo"]
+[ext_resource type="Texture2D" uid="uid://drkwhu4bp65ba" path="res://textures/map-textures/dev-test/CaveMagma.png" id="6_2cqfq"]
+[ext_resource type="Texture2D" uid="uid://012vntr6lhq6" path="res://textures/map-textures/dev-test/CaveMagmaRocks.png" id="7_yaehf"]
+[ext_resource type="Texture2D" uid="uid://cyo820rl0xobi" path="res://textures/map-textures/dev-test/CaveMagmaSoil.png" id="8_074og"]
+[ext_resource type="Texture2D" uid="uid://cmk4bwooinfv5" path="res://textures/map-textures/dev-test/CaveToxicSpores.png" id="9_cegan"]
+[ext_resource type="Texture2D" uid="uid://bqsi8g61u7cal" path="res://textures/map-textures/dev-test/CaveToxicSubstance.png" id="10_82xsv"]
+[ext_resource type="PackedScene" uid="uid://ctjracs3rnsxu" path="res://scenes/bonuses/trampoline.tscn" id="12_dg77c"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_getpj"]
 texture = ExtResource("1_efxa6")
@@ -4113,7 +4114,9 @@ texture = ExtResource("1_efxa6")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ryguw"]
 texture = ExtResource("2_dg77c")
+texture_region_size = Vector2i(1024, 1024)
 0:0/0 = 0
+0:0/0/physics_layer_1/polygon_0/points = PackedVector2Array(-512, -512, 512, -512, 512, 512, -512, 512)
 1:0/0 = 0
 2:0/0 = 0
 3:0/0 = 0
@@ -32815,6 +32818,8 @@ texture = ExtResource("10_82xsv")
 [sub_resource type="TileSet" id="TileSet_ig7tw"]
 tile_size = Vector2i(1024, 1024)
 physics_layer_0/collision_layer = 1
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 2
 sources/0 = SubResource("TileSetAtlasSource_getpj")
 sources/1 = SubResource("TileSetAtlasSource_ryguw")
 sources/2 = SubResource("TileSetAtlasSource_d13ii")
@@ -32845,7 +32850,16 @@ texture_filter = 1
 scale = Vector2(0.04, 0.04)
 tile_set = SubResource("TileSet_ig7tw")
 format = 2
-layer_0/tile_data = PackedInt32Array(59703326, 2, 0, 59637790, 2, 0, 59572254, 2, 0, 61472852, 2, 0, 61472853, 2, 0, 61472854, 2, 0, 983040, 2, 0, 983041, 2, 0, 983042, 2, 0, 983043, 2, 0, 983044, 2, 0, 983045, 2, 0, 983046, 2, 0, 983047, 2, 0, 983048, 2, 0, 983049, 2, 0, 983050, 2, 0, 983051, 2, 0, 983052, 2, 0, 983053, 2, 0, 983054, 2, 0, 983055, 2, 0, 983056, 2, 0, 983057, 2, 0, 983058, 2, 0, 983059, 2, 0, 983060, 2, 0, 983061, 2, 0, 983062, 2, 0, 983063, 2, 0, 983064, 2, 0, 983065, 2, 0, 983066, 2, 0, 983067, 2, 0, 65535, 2, 0, 131071, 2, 0, 196607, 2, 0, 262143, 2, 0, 327679, 2, 0, 393215, 2, 0, 458751, 2, 0, 524287, 2, 0, 589823, 2, 0, 655359, 2, 0, 720895, 2, 0, 786431, 2, 0, 851967, 2, 0, 917503, 2, 0, 983039, 2, 0, 1048575, 2, 0, 28, 2, 0, 65564, 2, 0, 131100, 2, 0, 196636, 2, 0, 262172, 2, 0, 327708, 2, 0, 393244, 2, 0, 458780, 2, 0, 524316, 2, 0, 589852, 2, 0, 655388, 2, 0, 720924, 2, 0, 786460, 2, 0, 851996, 2, 0, 917532, 2, 0, 983068, 2, 0)
+layer_0/tile_data = PackedInt32Array(59703326, 2, 0, 59637790, 2, 0, 59572254, 2, 0, 61472852, 2, 0, 61472853, 2, 0, 61472854, 2, 0, 983040, 2, 0, 983041, 2, 0, 983042, 2, 0, 983043, 2, 0, 983044, 2, 0, 983045, 2, 0, 983046, 2, 0, 983047, 2, 0, 983048, 2, 0, 983049, 2, 0, 983050, 2, 0, 983051, 2, 0, 983052, 2, 0, 983053, 2, 0, 983054, 2, 0, 983055, 2, 0, 983056, 2, 0, 983057, 2, 0, 983058, 2, 0, 983059, 2, 0, 983060, 2, 0, 983061, 2, 0, 983062, 2, 0, 983063, 2, 0, 983064, 2, 0, 983065, 2, 0, 983066, 2, 0, 983067, 2, 0, 65535, 2, 0, 131071, 2, 0, 196607, 2, 0, 262143, 2, 0, 327679, 2, 0, 393215, 2, 0, 458751, 2, 0, 524287, 2, 0, 589823, 2, 0, 655359, 2, 0, 720895, 2, 0, 786431, 2, 0, 851967, 2, 0, 917503, 2, 0, 983039, 2, 0, 1048575, 2, 0, 28, 2, 0, 65564, 2, 0, 131100, 2, 0, 196636, 2, 0, 262172, 2, 0, 327708, 2, 0, 393244, 2, 0, 458780, 2, 0, 524316, 2, 0, 589852, 2, 0, 655388, 2, 0, 720924, 2, 0, 786460, 2, 0, 851996, 2, 0, 917532, 2, 0, 983068, 2, 0, 655361, 1, 0, 655362, 1, 0, 655363, 1, 0, 262150, 1, 0, 262151, 1, 0, 262152, 1, 0, 720916, 1, 0, 720917, 1, 0, 720918, 1, 0, 786443, 1, 0, 786444, 1, 0, 786442, 1, 0, 262168, 1, 0, 262169, 1, 0, 262170, 1, 0, -131054, 1, 0, -131053, 1, 0, -131052, 1, 0, -196598, 1, 0, -196597, 1, 0, -196596, 1, 0, 131086, 1, 0, 131087, 1, 0, 131088, 1, 0, 262162, 1, 0, 262163, 1, 0, -1, 2, 0, -65537, 2, 0, -131073, 2, 0, -196609, 2, 0, -262145, 2, 0, -327681, 2, 0, -393217, 2, 0, -458753, 2, 0, -524289, 2, 0, -589825, 2, 0, -655361, 2, 0, -720897, 2, 0, -786433, 2, 0, -65508, 2, 0, -131044, 2, 0, -196580, 2, 0, -262116, 2, 0, -393188, 2, 0, -458724, 2, 0, -327652, 2, 0, -524260, 2, 0, -655332, 2, 0, -720868, 2, 0, -589796, 2, 0, -786404, 2, 0, -851940, 2, 0, -917476, 2, 0, -1572836, 2, 0, -1507300, 2, 0, -1441764, 2, 0, -1376228, 2, 0, -1310692, 2, 0, -1245156, 2, 0, -1179620, 2, 0, -1114084, 2, 0, -1048548, 2, 0, -983012, 2, 0, -1572865, 2, 0, -1507329, 2, 0, -1441793, 2, 0, -1376257, 2, 0, -1310721, 2, 0, -1245185, 2, 0, -1179649, 2, 0, -1114113, 2, 0, -1048577, 2, 0, -851969, 2, 0, -917505, 2, 0, -983041, 2, 0, -1638372, 2, 0, -655355, 1, 0, -655354, 1, 0, -655353, 1, 0, -983013, 1, 0, -983014, 1, 0, -983015, 1, 0, -983016, 1, 0, -983017, 1, 0, -983018, 1, 0, -983019, 1, 0, -983020, 1, 0, -524264, 1, 0, -524265, 1, 0, -524266, 1, 0, -786418, 1, 0, -786417, 1, 0, -786416, 1, 0, -1179647, 1, 0, -1179646, 1, 0, -1179645, 1, 0, -1441783, 1, 0, -1441782, 1, 0, -1441781, 1, 0, -1441780, 1, 0, -1441779, 1, 0, -1376239, 1, 0, -1376238, 1, 0)
 
 [node name="CharacterBody2D" parent="." unique_id=448719249 instance=ExtResource("1_ig7tw")]
 position = Vector2(566, 320)
+collision_layer = 3
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1460559291]
+position = Vector2(10, 3)
+position_smoothing_enabled = true
+
+[node name="Trampoline" parent="." unique_id=1455999641 instance=ExtResource("12_dg77c")]
+position = Vector2(874, 428)
+scale = Vector2(2.2, 2.2)

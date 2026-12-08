@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://ctjracs3rnsxu"]
+
+[ext_resource type="Script" uid="uid://cnt6ibq07l6pf" path="res://scenes/bonuses/trampoline.gd" id="1_w3hma"]
+[ext_resource type="Texture2D" uid="uid://da061d0tkw22" path="res://textures/bonus-textures/dev-test/trampoline-2D.jpg" id="2_odci7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0y7vt"]
+
+[node name="Trampoline" type="Area2D" unique_id=1455999641]
+script = ExtResource("1_w3hma")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1543268660]
+shape = SubResource("RectangleShape2D_0y7vt")
+debug_color = Color(2.9841065e-06, 0.650898, 0.08221153, 0.41960785)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1644350189]
+scale = Vector2(0.020408165, 0.020408165)
+texture = ExtResource("2_odci7")

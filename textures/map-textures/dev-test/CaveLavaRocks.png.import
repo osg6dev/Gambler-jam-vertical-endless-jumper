@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://61t2fih1fiwl"
-path="res://.godot/imported/CaveBush.png-3a113b421937b0dc5aeeb6887fa111cb.ctex"
+uid="uid://bgsihd1hm1a3x"
+path="res://.godot/imported/CaveLavaRocks.png-babae0c0f9688a1c85abdb272777f7c3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://textures/map-textures/dev-test-textures(to delete later)/CaveBush.png"
-dest_files=["res://.godot/imported/CaveBush.png-3a113b421937b0dc5aeeb6887fa111cb.ctex"]
+source_file="res://textures/map-textures/dev-test/CaveLavaRocks.png"
+dest_files=["res://.godot/imported/CaveLavaRocks.png-babae0c0f9688a1c85abdb272777f7c3.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cmk4bwooinfv5"
-path="res://.godot/imported/CaveToxicSpores.png-bc958f03e9299819acf56579e6fe34f7.ctex"
+uid="uid://drkwhu4bp65ba"
+path="res://.godot/imported/CaveMagma.png-d01f9e60da08b283c04f7335d82bc1f4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://textures/map-textures/dev-test-textures(to delete later)/CaveToxicSpores.png"
-dest_files=["res://.godot/imported/CaveToxicSpores.png-bc958f03e9299819acf56579e6fe34f7.ctex"]
+source_file="res://textures/map-textures/dev-test/CaveMagma.png"
+dest_files=["res://.godot/imported/CaveMagma.png-d01f9e60da08b283c04f7335d82bc1f4.ctex"]
 
 [params]
 

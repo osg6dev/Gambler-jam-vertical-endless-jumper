@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cyo820rl0xobi"
-path="res://.godot/imported/CaveMagmaSoil.png-e1b345f5e800459cb903a093acef3c98.ctex"
+uid="uid://da061d0tkw22"
+path="res://.godot/imported/trampoline-2D.jpg-026cfeedf604d857b2204ce1c84b31e6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://textures/map-textures/dev-test-textures(to delete later)/CaveMagmaSoil.png"
-dest_files=["res://.godot/imported/CaveMagmaSoil.png-e1b345f5e800459cb903a093acef3c98.ctex"]
+source_file="res://textures/bonus-textures/dev-test/trampoline-2D.jpg"
+dest_files=["res://.godot/imported/trampoline-2D.jpg-026cfeedf604d857b2204ce1c84b31e6.ctex"]
 
 [params]
 

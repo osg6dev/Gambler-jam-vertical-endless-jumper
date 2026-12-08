@@ -13,7 +13,7 @@ config_version=5
 config/name="Vertical-endless-runner"
 run/main_scene="uid://bccmhrs5y4m2"
 config/features=PackedStringArray("4.7", "Mobile")
-config/icon="res://icon.svg"
+config/icon="res://textures/character-textures/dev-test/icon.svg"
 
 [display]
 

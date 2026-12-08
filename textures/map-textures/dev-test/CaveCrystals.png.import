@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bwhftd63755e3"
-path="res://.godot/imported/CaveGoldenStones.png-7f95a600246e835d3f482679853509ff.ctex"
+uid="uid://ch8q8hj56dap3"
+path="res://.godot/imported/CaveCrystals.png-fcc0f59605f04d22981cebe2903f9840.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://textures/map-textures/dev-test-textures(to delete later)/CaveGoldenStones.png"
-dest_files=["res://.godot/imported/CaveGoldenStones.png-7f95a600246e835d3f482679853509ff.ctex"]
+source_file="res://textures/map-textures/dev-test/CaveCrystals.png"
+dest_files=["res://.godot/imported/CaveCrystals.png-fcc0f59605f04d22981cebe2903f9840.ctex"]
 
 [params]
 

@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bdm83yw3qjse8"]
 
 [ext_resource type="Script" uid="uid://bw5nfqsmy1egj" path="res://scenes/main_character.gd" id="1_ig48j"]
-[ext_resource type="Texture2D" uid="uid://bp3iowkfvs4f1" path="res://icon.svg" id="1_nrcqd"]
-[ext_resource type="Texture2D" uid="uid://doaccmm171k5v" path="res://6d88875a-9acd-4700-9a83-ddec80d3b0b1.png" id="2_ig48j"]
+[ext_resource type="Texture2D" uid="uid://bp3iowkfvs4f1" path="res://textures/character-textures/dev-test/icon.svg" id="1_nrcqd"]
+[ext_resource type="Texture2D" uid="uid://doaccmm171k5v" path="res://textures/character-textures/dev-test/6d88875a-9acd-4700-9a83-ddec80d3b0b1.png" id="2_ig48j"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_nrcqd"]
 animations = [{
