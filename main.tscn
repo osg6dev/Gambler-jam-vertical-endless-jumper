@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://cmk4bwooinfv5" path="res://textures/map-textures/dev-test/CaveToxicSpores.png" id="9_cegan"]
 [ext_resource type="Texture2D" uid="uid://bqsi8g61u7cal" path="res://textures/map-textures/dev-test/CaveToxicSubstance.png" id="10_82xsv"]
 [ext_resource type="PackedScene" uid="uid://ctjracs3rnsxu" path="res://scenes/bonuses/trampoline.tscn" id="12_dg77c"]
+[ext_resource type="Script" uid="uid://rpj8c8x3bt43" path="res://scenes/label.gd" id="13_ycdy4"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_getpj"]
 texture = ExtResource("1_efxa6")
@@ -32855,6 +32856,7 @@ layer_0/tile_data = PackedInt32Array(59703326, 2, 0, 59637790, 2, 0, 59572254, 2
 [node name="CharacterBody2D" parent="." unique_id=448719249 instance=ExtResource("1_ig7tw")]
 position = Vector2(566, 320)
 collision_layer = 3
+collision_mask = 3
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1460559291]
 position = Vector2(10, 3)
@@ -32867,3 +32869,11 @@ scale = Vector2(2.2, 2.2)
 [node name="Music" type="AudioStreamPlayer" parent="." unique_id=1409142205]
 autoplay = true
 bus = &"Music"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=152968908]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=2127557898 node_paths=PackedStringArray("player")]
+offset_right = 40.0
+offset_bottom = 23.0
+script = ExtResource("13_ycdy4")
+player = NodePath("../../CharacterBody2D")
