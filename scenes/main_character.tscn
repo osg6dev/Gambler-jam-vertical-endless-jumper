@@ -1,14 +1,53 @@
 [gd_scene format=3 uid="uid://bdm83yw3qjse8"]
 
 [ext_resource type="Script" uid="uid://bw5nfqsmy1egj" path="res://scenes/main_character.gd" id="1_ig48j"]
-[ext_resource type="Texture2D" uid="uid://bp3iowkfvs4f1" path="res://textures/character-textures/dev-test/icon.svg" id="1_nrcqd"]
-[ext_resource type="Texture2D" uid="uid://doaccmm171k5v" path="res://textures/character-textures/dev-test/6d88875a-9acd-4700-9a83-ddec80d3b0b1.png" id="2_ig48j"]
+[ext_resource type="Texture2D" uid="uid://cn2oecbsdadra" path="res://sprite/robot anims.png" id="2_ig48j"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tqm6u"]
+atlas = ExtResource("2_ig48j")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e6tc2"]
+atlas = ExtResource("2_ig48j")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k0aba"]
+atlas = ExtResource("2_ig48j")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ogw1n"]
+atlas = ExtResource("2_ig48j")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0d0nc"]
+atlas = ExtResource("2_ig48j")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0ltrl"]
+atlas = ExtResource("2_ig48j")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kvjf6"]
+atlas = ExtResource("2_ig48j")
+region = Rect2(0, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hj3w6"]
+atlas = ExtResource("2_ig48j")
+region = Rect2(32, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hodpe"]
+atlas = ExtResource("2_ig48j")
+region = Rect2(64, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qoi8n"]
+atlas = ExtResource("2_ig48j")
+region = Rect2(96, 96, 32, 32)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_nrcqd"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("1_nrcqd")
+"texture": SubResource("AtlasTexture_tqm6u")
 }],
 "loop": 1,
 "name": &"crouching",
@@ -16,7 +55,16 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_ig48j")
+"texture": SubResource("AtlasTexture_e6tc2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k0aba")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ogw1n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0d0nc")
 }],
 "loop": 1,
 "name": &"idle",
@@ -24,7 +72,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_ig48j")
+"texture": SubResource("AtlasTexture_0ltrl")
 }],
 "loop": 1,
 "name": &"jumping",
@@ -32,7 +80,16 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_ig48j")
+"texture": SubResource("AtlasTexture_kvjf6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hj3w6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hodpe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qoi8n")
 }],
 "loop": 1,
 "name": &"running",
@@ -49,15 +106,18 @@ script = ExtResource("1_ig48j")
 
 [node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=2051349011]
 texture_filter = 1
-position = Vector2(-0.007577896, 0)
-scale = Vector2(0.0468898, 0.028645843)
+position = Vector2(-0.9999999, -1.0000038)
+scale = Vector2(2.5, 2.5)
 sprite_frames = SubResource("SpriteFrames_nrcqd")
-animation = &"crouching"
+animation = &"jumping"
+autoplay = "idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=231420205]
+visible = false
 shape = SubResource("RectangleShape2D_0y7vt")
 
 [node name="CeilingCheck" type="ShapeCast2D" parent="." unique_id=1358707616]
+visible = false
 shape = SubResource("RectangleShape2D_ig48j")
 
 [node name="LandSound" type="AudioStreamPlayer" parent="." unique_id=1277266945]

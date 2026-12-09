@@ -78,11 +78,13 @@ func _physics_process(delta: float) -> void:
 			jump_sound.play()
 			jump_charge = 0.0
 	else:
-		jump_charge = 0.0
-		if is_charging and not charge_sound.playing:
+			jump_charge = 0.0
+	if is_charging and not charge_sound.playing:
 			charge_sound.play()
-		elif not is_charging:
+	elif not is_charging:
 			charge_sound.stop()
+	if is_charging: 
+			sprite_2d.animation = "crouching"
 
 	# Get the input direction and handle the movement/deceleration.
 	var direction := 0.0 if is_charging else Input.get_axis("left", "right")
