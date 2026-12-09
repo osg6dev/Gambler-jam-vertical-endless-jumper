@@ -14,7 +14,7 @@ signal died
 @onready var run_sound: AudioStreamPlayer = $RunSound
 @onready var hurt_sound: AudioStreamPlayer = $HurtSound
 @onready var heal_sound: AudioStreamPlayer = $HealSound
-@onready var max_life_sound: AudioStreamPlayer = $MaxLifeSound
+@onready var healslot_sound: AudioStreamPlayer = $HealSlotPickupSound
 
 const SPEED = 400.0
 const CROUCH_SPEED = 150.0
@@ -60,12 +60,10 @@ func _ready() -> void:
 
 
 # --- Bonus et dégâts ---
-
 func launch(force: float) -> void:
 	velocity.y = force
 	is_boosted = true
 	set_collision_mask_value(2, false)
-
 
 func take_damage() -> void:
 	if is_invincible:
@@ -76,7 +74,6 @@ func take_damage() -> void:
 	shake_camera()
 	if lives <= 0:
 		died.emit()
-		get_tree().reload_current_scene()
 		return
 	is_invincible = true
 	var tween := create_tween().set_loops(7)
@@ -92,7 +89,8 @@ func heal(amount: int = 1) -> bool:
 		return false
 	lives = min(lives + amount, max_lives)
 	lives_changed.emit(lives, max_lives)
-	heal_sound.play()
+	if lives < max_lives:
+		heal_sound.play()
 	return true
 
 
@@ -101,9 +99,8 @@ func add_heart_slot() -> bool:
 	if max_lives >= MAX_LIVES_LIMIT:
 		return false
 	max_lives += 1
-	lives += 1
 	lives_changed.emit(lives, max_lives)
-	max_life_sound.play()
+	healslot_sound.play()
 	return true
 
 

@@ -12,7 +12,12 @@
 [ext_resource type="Texture2D" uid="uid://cmk4bwooinfv5" path="res://textures/map-textures/dev-test/CaveToxicSpores.png" id="9_cegan"]
 [ext_resource type="Texture2D" uid="uid://bqsi8g61u7cal" path="res://textures/map-textures/dev-test/CaveToxicSubstance.png" id="10_82xsv"]
 [ext_resource type="PackedScene" uid="uid://ctjracs3rnsxu" path="res://scenes/bonuses/trampoline.tscn" id="12_dg77c"]
-[ext_resource type="Script" uid="uid://rpj8c8x3bt43" path="res://scenes/label.gd" id="13_ycdy4"]
+[ext_resource type="Script" uid="uid://bv4wjnnc26b71" path="res://lives_bar.gd" id="14_w48qg"]
+[ext_resource type="Texture2D" uid="uid://dv6txfkyar4ei" path="res://textures/bonus-textures/dev-test/battery-pixelart.jpg" id="15_2cqfq"]
+[ext_resource type="Script" uid="uid://bcs75q84lq5rd" path="res://game_over.gd" id="16_074og"]
+[ext_resource type="Texture2D" uid="uid://bejtch3f18vmo" path="res://textures/bonus-textures/dev-test/battery-pixelart-empty.png" id="16_yaehf"]
+[ext_resource type="PackedScene" uid="uid://cxiv2exrgj1qf" path="res://scenes/bonuses/battery_slot.tscn" id="17_074og"]
+[ext_resource type="PackedScene" uid="uid://vciiivjcmaps" path="res://scenes/bonuses/battery.tscn" id="18_cegan"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_getpj"]
 texture = ExtResource("1_efxa6")
@@ -32872,8 +32877,27 @@ bus = &"Music"
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=152968908]
 
-[node name="Label" type="Label" parent="CanvasLayer" unique_id=2127557898 node_paths=PackedStringArray("player")]
-offset_right = 40.0
-offset_bottom = 23.0
-script = ExtResource("13_ycdy4")
+[node name="LivesBar" type="HBoxContainer" parent="CanvasLayer" unique_id=1405079725 node_paths=PackedStringArray("player")]
+texture_filter = 1
+offset_left = 15.0
+offset_top = 16.0
+offset_right = 55.0
+offset_bottom = 56.0
+script = ExtResource("14_w48qg")
 player = NodePath("../../CharacterBody2D")
+full_texture = ExtResource("15_2cqfq")
+empty_texture = ExtResource("16_yaehf")
+
+[node name="GameOver" type="Control" parent="CanvasLayer" unique_id=289051800 node_paths=PackedStringArray("player")]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("16_074og")
+player = NodePath("../../CharacterBody2D")
+
+[node name="BatterySlot" parent="." unique_id=1579548085 instance=ExtResource("17_074og")]
+position = Vector2(87, 581)
+
+[node name="Battery" parent="." unique_id=867659129 instance=ExtResource("18_cegan")]
+position = Vector2(803, 583)
