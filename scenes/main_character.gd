@@ -4,6 +4,10 @@ extends CharacterBody2D
 @onready var sprite_2d: AnimatedSprite2D = $Sprite2D
 @onready var collision_shape: CollisionShape2D = $CollisionShape2D
 @onready var camera: Camera2D = $Camera2D
+@onready var jump_sound: AudioStreamPlayer = $JumpSound
+@onready var land_sound: AudioStreamPlayer = $LandSound
+@onready var charge_sound: AudioStreamPlayer = $ChargeSound
+@onready var run_sound: AudioStreamPlayer = $RunSound
 
 const SPEED = 400.0
 const CROUCH_SPEED = 150.0
@@ -18,10 +22,9 @@ var is_crouching := false
 var jump_charge := 0.0
 var is_charging := false
 var is_boosted := false
-
+var was_on_floor := true
 var standing_size: Vector2
 var standing_pos_y: float
-
 var camera_x: float
 var camera_start_y: float
 
@@ -72,9 +75,14 @@ func _physics_process(delta: float) -> void:
 			is_charging = jump_charge > CHARGE_START_DELAY
 		if Input.is_action_just_released("jump"):
 			velocity.y = lerp(MIN_JUMP_VELOCITY, MAX_JUMP_VELOCITY, jump_charge / MAX_CHARGE_TIME)
+			jump_sound.play()
 			jump_charge = 0.0
 	else:
 		jump_charge = 0.0
+		if is_charging and not charge_sound.playing:
+			charge_sound.play()
+		elif not is_charging:
+			charge_sound.stop()
 
 	# Get the input direction and handle the movement/deceleration.
 	var direction := 0.0 if is_charging else Input.get_axis("left", "right")
@@ -87,6 +95,16 @@ func _physics_process(delta: float) -> void:
 		velocity.x = move_toward(velocity.x, 0, friction)
 
 	move_and_slide()
+	
+	if is_on_floor() and not was_on_floor:
+		land_sound.play()
+		was_on_floor = is_on_floor()
+
+	var is_running = is_on_floor() and abs(velocity.x) > 1 and not is_crouching
+	if is_running and not run_sound.playing:
+		run_sound.play()
+	elif not is_running:
+		run_sound.stop()
 	
 	if is_boosted and velocity.y >= 0:
 		set_collision_mask_value(2, true)

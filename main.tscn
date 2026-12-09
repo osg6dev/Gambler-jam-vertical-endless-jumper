@@ -32863,3 +32863,7 @@ position_smoothing_enabled = true
 [node name="Trampoline" parent="." unique_id=1455999641 instance=ExtResource("12_dg77c")]
 position = Vector2(874, 428)
 scale = Vector2(2.2, 2.2)
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1409142205]
+autoplay = true
+bus = &"Music"

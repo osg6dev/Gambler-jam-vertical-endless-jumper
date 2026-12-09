@@ -59,3 +59,15 @@ shape = SubResource("RectangleShape2D_0y7vt")
 
 [node name="CeilingCheck" type="ShapeCast2D" parent="." unique_id=1358707616]
 shape = SubResource("RectangleShape2D_ig48j")
+
+[node name="LandSound" type="AudioStreamPlayer" parent="." unique_id=1277266945]
+bus = &"SFX"
+
+[node name="JumpSound" type="AudioStreamPlayer" parent="." unique_id=1370315898]
+bus = &"SFX"
+
+[node name="ChargeSound" type="AudioStreamPlayer" parent="." unique_id=476651075]
+bus = &"SFX"
+
+[node name="RunSound" type="AudioStreamPlayer" parent="." unique_id=1633994573]
+bus = &"SFX"

@@ -15,3 +15,6 @@ debug_color = Color(2.9841065e-06, 0.650898, 0.08221153, 0.41960785)
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1644350189]
 scale = Vector2(0.020408165, 0.020408165)
 texture = ExtResource("2_odci7")
+
+[node name="BounceSound" type="AudioStreamPlayer" parent="." unique_id=1167431994]
+bus = &"SFX"
