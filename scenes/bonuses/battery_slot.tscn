@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cxiv2exrgj1qf"]
+
+[ext_resource type="Script" uid="uid://b0krfvk1wg5kj" path="res://scenes/bonuses/battery_slot.gd" id="1_2jn3f"]
+[ext_resource type="Texture2D" uid="uid://bejtch3f18vmo" path="res://textures/bonus-textures/dev-test/battery-pixelart-empty.png" id="2_td3tl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ur62d"]
+size = Vector2(58, 58)
+
+[node name="BatterySlot" type="Area2D" unique_id=1579548085]
+script = ExtResource("1_2jn3f")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1271546462]
+shape = SubResource("RectangleShape2D_ur62d")
+debug_color = Color(0.085592754, 0.6483411, 0.08872003, 0.41960785)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1765664555]
+position = Vector2(-2.3841858e-07, -2.3841858e-07)
+scale = Vector2(0.046052627, 0.046052627)
+texture = ExtResource("2_td3tl")
+
+[node name="BatterySlotSound" type="AudioStreamPlayer" parent="." unique_id=1449604442]
+bus = &"SFX"
