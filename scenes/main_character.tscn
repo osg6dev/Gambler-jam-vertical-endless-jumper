@@ -131,3 +131,12 @@ bus = &"SFX"
 
 [node name="RunSound" type="AudioStreamPlayer" parent="." unique_id=1633994573]
 bus = &"SFX"
+
+[node name="HealSound" type="AudioStreamPlayer" parent="." unique_id=1755760006]
+bus = &"SFX"
+
+[node name="HurtSound" type="AudioStreamPlayer" parent="." unique_id=414632614]
+bus = &"SFX"
+
+[node name="HealSlotPickupSound" type="AudioStreamPlayer" parent="." unique_id=439760739]
+bus = &"SFX"
