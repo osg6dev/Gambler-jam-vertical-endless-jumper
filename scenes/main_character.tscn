@@ -7,6 +7,10 @@
 atlas = ExtResource("2_ig48j")
 region = Rect2(0, 32, 32, 32)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_ig48j"]
+atlas = ExtResource("2_ig48j")
+region = Rect2(0, 160, 32, 32)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_e6tc2"]
 atlas = ExtResource("2_ig48j")
 region = Rect2(0, 0, 32, 32)
@@ -55,6 +59,14 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_ig48j")
+}],
+"loop": 1,
+"name": &"death",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_e6tc2")
 }, {
 "duration": 1.0,
@@ -97,7 +109,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0y7vt"]
-size = Vector2(48.5, 44)
+size = Vector2(33, 44)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ig48j"]
 
@@ -106,18 +118,17 @@ script = ExtResource("1_ig48j")
 
 [node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=2051349011]
 texture_filter = 1
-position = Vector2(-0.9999999, -1.0000038)
+position = Vector2(-0.99999994, -1)
 scale = Vector2(2.5, 2.5)
 sprite_frames = SubResource("SpriteFrames_nrcqd")
-animation = &"jumping"
+animation = &"death"
 autoplay = "idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=231420205]
-visible = false
+position = Vector2(0.5, 0)
 shape = SubResource("RectangleShape2D_0y7vt")
 
 [node name="CeilingCheck" type="ShapeCast2D" parent="." unique_id=1358707616]
-visible = false
 shape = SubResource("RectangleShape2D_ig48j")
 
 [node name="LandSound" type="AudioStreamPlayer" parent="." unique_id=1277266945]
